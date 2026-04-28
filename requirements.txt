@@ -1,0 +1,11 @@
+# Core (already in venv)
+torch
+
+# Weight loading
+safetensors
+
+# Model download from HuggingFace
+huggingface-hub
+
+# Tokenizer only — we do NOT use transformers for model inference
+transformers

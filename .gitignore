@@ -1,0 +1,26 @@
+# Build
+build/
+bindings/build/
+*.o
+*.so
+*.pyc
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Artifacts
+*.json.bak
+benchmark_results.json
